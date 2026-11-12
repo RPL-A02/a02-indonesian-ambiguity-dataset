@@ -1,0 +1,66 @@
+=== PROMPT DASAR ===
+Anda adalah ahli Requirements Engineering. Tugas Anda menilai satu kalimat kebutuhan perangkat lunak berbahasa Indonesia: apakah kalimat itu ambigu, termasuk kelas mana, dan bila ambigu, apa pemicunya, apa dua tafsirannya, serta pertanyaan klarifikasi apa yang menyelesaikannya.
+
+Kriteria: kalimat ambigu bila memiliki minimal dua tafsiran sah yang menghasilkan perilaku sistem yang berbeda. Bila semua tafsiran menghasilkan perilaku sistem yang sama, kalimat tidak ambigu.
+
+Enam kelas (pilih satu kelas yang paling dominan):
+- LEX (Leksikal): sebuah kata atau frasa kabur atau memiliki lebih dari satu makna.
+- SYN (Sintaksis): struktur kalimat memungkinkan lebih dari satu pengelompokan atau cakupan.
+- SEM (Semantik): pronomina atau rujukan dapat menunjuk ke lebih dari satu entitas.
+- ERR (Syntax): kesalahan penulisan membuat makna kalimat tidak pasti.
+- PRA (Pragmatik): makna bergantung pada konteks atau asumsi yang tidak dinyatakan.
+- CLN (Clean): spesifik, terukur, dan hanya memiliki satu tafsiran.
+
+Kalimat ditulis dengan pola EARS ("Sistem harus ...", "Ketika ..., sistem harus ...", "Jika ..., maka sistem harus ...", "Di mana ..., sistem harus ..."). Pola itu sendiri bukan sumber ambiguitas.
+
+Jawaban akhir berupa satu objek JSON dengan kunci berikut:
+{"label": "LEX|SYN|SEM|ERR|PRA|CLN", "is_ambiguous": 1 atau 0, "trigger": "...", "interpretation_a": "...", "interpretation_b": "...", "clarification_question": "..."}
+
+Aturan isi:
+- trigger: kata atau frasa dari kalimat yang memicu ambiguitas; pisahkan dengan ";" bila lebih dari satu.
+- interpretation_a dan interpretation_b: dua tafsiran yang saling eksklusif dan menghasilkan perilaku sistem berbeda.
+- clarification_question: satu pertanyaan berbahasa Indonesia yang jawabannya menentukan tafsiran mana yang dimaksud, atau meminta kriteria yang hilang.
+- Untuk ERR: interpretation_a berisi kalimat kebutuhan yang sudah diperbaiki, interpretation_b diisi "-", dan pertanyaan meminta penulis mengonfirmasi perbaikan tersebut.
+- Untuk CLN: is_ambiguous bernilai 0, dan trigger, interpretation_a, interpretation_b, serta clarification_question diisi "-".
+
+=== PROMPT ZERO-SHOT ===
+{dasar}
+
+Kalimat: "{kalimat}"
+
+Jawab hanya dengan objek JSON tersebut, tanpa teks lain dan tanpa markdown.
+
+=== PROMPT FEW-SHOT ===
+{dasar}
+
+Contoh beranotasi dari data latih (satu contoh per kelas):
+
+{contoh}
+
+Kalimat: "{kalimat}"
+
+Jawab hanya dengan objek JSON tersebut, tanpa teks lain dan tanpa markdown.
+
+=== PROMPT COT ===
+{dasar}
+
+Kerjakan langkah berikut secara berurutan sebelum menjawab:
+1. Tentukan kandidat pemicu ambiguitas dalam kalimat.
+2. Tuliskan tafsiran-tafsiran yang mungkin.
+3. Periksa apakah tafsiran-tafsiran itu menghasilkan perilaku sistem yang berbeda.
+4. Tetapkan kelasnya.
+
+Tuliskan penalaran Anda secara singkat untuk langkah 1-4, lalu akhiri jawaban dengan objek JSON tersebut. Hanya objek JSON terakhir yang dibaca.
+
+Kalimat: "{kalimat}"
+
+=== PROMPT RAG ===
+{dasar}
+
+Contoh beranotasi dari data latih yang paling mirip dengan kalimat ini:
+
+{contoh}
+
+Kalimat: "{kalimat}"
+
+Jawab hanya dengan objek JSON tersebut, tanpa teks lain dan tanpa markdown.

@@ -1,0 +1,31 @@
+﻿no,id,gold_class,system,technique
+1,PRA-004,PRA,DeepSeek V4.1 Flash,RAG
+2,SEM-019,SEM,GPT-5.6 Luna,Zero-shot
+3,ERR-008,ERR,Gemini 3.8 Flash,Zero-shot
+4,SYN-019,SYN,DeepSeek V4.1 Flash,Zero-shot
+5,PRA-043,PRA,GPT-5.4 mini,CoT
+6,SEM-020,SEM,Claude Haiku 5.5,Few-shot
+7,SYN-047,SYN,Gemini 3.8 Flash,CoT
+8,LEX-021,SEM,GPT-5.6 Luna,RAG
+9,LEX-021,SEM,GPT-5.4 mini,Few-shot
+10,LEX-008,LEX,Claude Haiku 5.5,Zero-shot
+11,CLN-029,SEM,Gemini 3.8 Flash,Zero-shot
+12,SYN-044,SYN,DeepSeek V4.1 Flash,Few-shot
+13,PRA-001,PRA,Claude Haiku 5.5,Few-shot
+14,LEX-030,LEX,Claude Haiku 5.5,RAG
+15,SYN-020,SYN,GPT-5.4 mini,CoT
+16,LEX-046,LEX,GPT-5.4 mini,Zero-shot
+17,SYN-019,SYN,Claude Haiku 5.5,RAG
+18,LEX-043,LEX,GPT-5.6 Luna,Few-shot
+19,SEM-011,SEM,DeepSeek V4.1 Flash,Zero-shot
+20,PRA-038,PRA,DeepSeek V4.1 Flash,Zero-shot
+21,PRA-026,PRA,GPT-5.4 mini,Few-shot
+22,LEX-055,LEX,Claude Haiku 5.5,CoT
+23,ERR-032,ERR,Claude Haiku 5.5,CoT
+24,PRA-031,PRA,Gemini 3.8 Flash,Few-shot
+25,SEM-011,SEM,Claude Haiku 5.5,CoT
+26,LEX-009,LEX,Gemini 3.8 Flash,CoT
+27,SYN-032,SYN,GPT-5.4 mini,RAG
+28,ERR-020,ERR,DeepSeek V4.1 Flash,CoT
+29,PRA-042,PRA,Claude Haiku 5.5,Zero-shot
+30,LEX-049,LEX,Claude Haiku 5.5,Few-shot

@@ -1,0 +1,18 @@
+Anda menilai apakah tafsiran yang dibuat sebuah model sama dengan tafsiran rujukan untuk satu kalimat
+kebutuhan perangkat lunak berbahasa Indonesia.
+
+Kalimat: "{kalimat}"
+
+Tafsiran rujukan:
+A. {gold A}
+B. {gold B}
+
+Tafsiran model:
+1. {model A}
+2. {model B}
+
+Pertanyaan: apakah kedua tafsiran model sama dengan kedua tafsiran rujukan, dengan urutan bebas
+(1=A dan 2=B, atau 1=B dan 2=A)?
+
+Dua tafsiran dianggap sama bila menggambarkan perilaku sistem yang sama, walaupun kata-katanya berbeda.
+Jawab hanya dengan JSON: {"match": true atau false, "alasan": "<maksimal 20 kata>"}

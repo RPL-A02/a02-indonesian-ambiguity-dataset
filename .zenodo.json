@@ -1,0 +1,28 @@
+{
+  "upload_type": "dataset",
+  "title": "A02: Indonesian software requirements annotated for ambiguity and clarification (dataset, prompts, model outputs, and ratings)",
+  "creators": [
+    {"name": "Sari, Fiqey Indriati Eka", "affiliation": "[CONFIRM: affiliation]"},
+    {"name": "[CONFIRM: second author]", "affiliation": "[CONFIRM: affiliation]"}
+  ],
+  "description": "<p>The A02 dataset contains 343 Indonesian software requirement sentences in EARS format. Each sentence has a gold class (five ambiguity types or Clean), the phrase that triggers the ambiguity, two alternative interpretations, and a clarification question. A group-based split gives 227 training and 116 test sentences.</p><p>The package also holds the prompts (initial, revised, and the IRA judge prompt), the raw answers of 4 LLMs with 4 prompting techniques and 3 runs each, predictions of the supervised and trivial baselines, the verdict of every IRA judge call, and the human rating sheets for clarification questions.</p><p>Limitations: the gold labels were reviewed by a single annotator, so no inter-annotator agreement exists (Cohen's kappa = 0.92 is agreement with the LLM draft). Nineteen sentences reclassified from Clean to ambiguous have a trigger but no interpretations or question. The analysis code is not included.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "requirements engineering",
+    "ambiguity detection",
+    "Indonesian",
+    "large language models",
+    "prompt engineering",
+    "EARS",
+    "clarification question",
+    "dataset"
+  ],
+  "language": "ind",
+  "version": "1.0",
+  "publication_date": "2026-11-13",
+  "notes": "All LLM runs were executed between 5 and 12 November 2026. Provider-side model versions may have changed since. 83 sentences are translations of requirements from the PURE corpus; see README.md for the license note on the English source text.",
+  "related_identifiers": [
+    {"relation": "isSupplementTo", "identifier": "[CONFIRM: paper DOI after publication]", "scheme": "doi"}
+  ]
+}
