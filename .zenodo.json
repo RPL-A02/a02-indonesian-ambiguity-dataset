@@ -35,5 +35,5 @@
   "language": "ind",
   "version": "1.0.1",
   "publication_date": "2026-11-13",
-  "notes": "All LLM runs were executed between 5 and 12 November 2026. Provider-side model versions may have changed since. 83 sentences are translations of requirements from the PURE corpus; see README.md for the license note on the English source text."
+  "notes": "83 sentences are translations of requirements from the PURE corpus; see README.md for the license note on the English source text."
 }
