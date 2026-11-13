@@ -33,7 +33,7 @@
     "dataset"
   ],
   "language": "ind",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "publication_date": "2026-11-13",
   "notes": "83 sentences are translations of requirements from the PURE corpus; see README.md for the license note on the English source text."
 }

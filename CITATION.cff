@@ -14,7 +14,7 @@ authors:
   - family-names: Taqiyudin
     given-names: Helmi
     affiliation: "Department of Informatics, Faculty of Intelligent Electrical and Informatics Technology, Institut Teknologi Sepuluh Nopember (ITS), Surabaya, Indonesia"
-version: "1.0.1"
+version: "1.0.0"
 date-released: 2026-11-13
 license: CC-BY-4.0
 abstract: "The A02 dataset contains 343 Indonesian software requirement sentences in EARS format, annotated with ambiguity class, trigger phrase, two alternative interpretations, and a clarification question. The package also includes prompts, raw outputs of 4 LLMs, baseline predictions, IRA judge verdicts, and human ratings."
